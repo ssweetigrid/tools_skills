@@ -1,0 +1,23 @@
+# Environment variables (sensitive keys)
+.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache / builds
+__pycache__/
+*.py[cod]
+*$py.class
+
+# CAD/inspection outputs
+outputs/
+*.step
+*.stl
+*.png
+traces/
+
+# OS metadata
+.DS_Store
+Thumbs.db

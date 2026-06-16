@@ -1,0 +1,12 @@
+# CAD RLM dependencies
+# NOTE: cadquery must be installed via conda (NOT pip) because it depends on
+# compiled OpenCASCADE C++ binaries that pip cannot build on all platforms.
+# See README.md for full setup instructions.
+#
+# Install cadquery first:
+#   conda install -c cadquery -c conda-forge cadquery=2.7.0 -y
+#
+# Then install the rest:
+trimesh
+matplotlib
+python-dotenv
